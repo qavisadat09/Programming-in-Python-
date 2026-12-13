@@ -11,7 +11,7 @@ students = [
 #1
 def calculate_average(marks):
     if len(marks) == 0:
-        return None
+        return 0
 
     for mark in marks:
         if mark < 0 or mark > 100:
